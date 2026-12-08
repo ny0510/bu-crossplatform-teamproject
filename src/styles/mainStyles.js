@@ -7,8 +7,8 @@ const completedOpacity = 0.4;
 export const mainStyles = StyleSheet.create({
   content: {
     ...commonStyles.screenInsets,
+    flex: 1,
     paddingTop: spacing.lg,
-    paddingBottom: 92,
     gap: 18,
   },
   heading: {
@@ -77,6 +77,10 @@ export const mainStyles = StyleSheet.create({
   },
   filterLabelSelected: {
     color: colors.onAccent,
+  },
+  taskLists: {
+    paddingBottom: 92,
+    gap: 18,
   },
   taskList: {
     gap: spacing.sm,

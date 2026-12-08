@@ -10,3 +10,10 @@ export async function loadTodos() {
   const storedTodos = await AsyncStorage.getItem(KEY);
   return storedTodos === null ? [] : JSON.parse(storedTodos);
 }
+
+export async function updateTodos(change) {
+  const todos = await loadTodos();
+  const nextTodos = change(todos);
+  await saveTodos(nextTodos);
+  return nextTodos;
+}
